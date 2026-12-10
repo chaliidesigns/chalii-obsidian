@@ -87,10 +87,10 @@ npm run build:obsidian   # writes ports/obsidian/theme.css + manifest.json
 
 **Chalii Designs** - design & engineering studio by Chalii wa UX/UI - [@chaliiwaui](https://github.com/chaliiwaui)
 
-- 📧 Email: me@makindajackson.com
-- 💼 LinkedIn: [Jackson Makinda](https://linkedin.com/in/makindajack)
-- 🎨 Dribbble: [@makindajack](https://dribbble.com/makindajack)
-- 🐦 Twitter: [@makindajack](https://twitter.com/makindajack)
+- 📧 Email: me@chaliidesigns.com
+- 💼 LinkedIn: [Jackson Makinda](https://linkedin.com/in/chaliidesigns)
+- 🎨 Dribbble: [@chaliidesigns](https://dribbble.com/chaliidesigns)
+- 🐦 X: [@chaliidesigns](https://x.com/chaliidesigns)
 
 Part of the **Chalii** design ecosystem - [Themes](https://github.com/chaliidesigns/chalii-themes) • [Icons](https://github.com/chaliidesigns/chalii-icons) • [Sublime](https://github.com/chaliidesigns/chalii-sublime) • [Zed](https://github.com/chaliidesigns/chalii-zed) • [Spicetify](https://github.com/chaliidesigns/chalii-spicetify)
 
